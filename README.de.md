@@ -13,7 +13,7 @@ Die abgegebenen Beispiele werden automatisiert getestet. Die vorhandenen Tests s
 
 ## Program 00
 
-Das Programm fragt den Benutzer nach einer Ganzzahl. Im Anschluss gibt es alle Ganzzahlen von 0 bis inklusive der eingegebenen Zahl in aufsteigender Reihenfolge jeweils getrennt durch ein Newline aus. Die Ausgabe wird mit einem Zeilenumbruch abgeschlossen.
+Das Programm fragt den Benutzer nach einer Ganzzahl. Im Anschluss gibt es alle Ganzzahlen von 0 bis einschließlich der eingegebenen Zahl in aufsteigender Reihenfolge jeweils getrennt durch einen Zeilenumbruch aus. Die Ausgabe wird mit einem Zeilenumbruch abgeschlossen.
 
 ### Beispieloutput
 
@@ -28,7 +28,7 @@ Please enter a final number:  3
 
 ## Program 01
 
-Das Programm fragt den Benutzer nach einer Ganzzahl. Im Anschluss gibt es alle Ganzzahlen von 0 bis inklusive der eingegebenen Zahl in aufsteigender Reihenfolge aus. Vor jeder Zahl wird jeweils ein Leerzeichen ausgegeben. Die Ausgabe wird mit einem Zeilenumbruch abgeschlossen.
+Das Programm fragt den Benutzer nach einer Ganzzahl. Im Anschluss gibt es alle Ganzzahlen von 0 bis einschließlich der eingegebenen Zahl in aufsteigender Reihenfolge aus. Vor jeder Zahl wird ein Leerzeichen ausgegeben. Die Ausgabe wird mit einem Zeilenumbruch abgeschlossen.
 
 ### Beispieloutput
 
@@ -40,9 +40,9 @@ Please enter a final number:  3
 
 ## Program 02
 
-Das Programm fragt den Benutzer nach einer Ganzzahl. Im Anschluss gibt es alle Ganzzahlen von 0 bis inklusive der eingegebenen Zahl in aufsteigender Reihenfolge aus. Die Zahlen werden durch ein `, ` getrennt. Nach der letzten Zahl sonn keine trennung mehr stattfinden, sondern stattdessen ein Zeilenumbruch ausgegeben werden.
+Das Programm fragt den Benutzer nach einer Ganzzahl. Im Anschluss gibt es alle Ganzzahlen von 0 bis einschließlich der eingegebenen Zahl in aufsteigender Reihenfolge aus. Die Zahlen werden durch ein Komma und ein Leerzeichen (", ") getrennt. Nach der letzten Zahl soll keine Trennung mehr stattfinden, sondern stattdessen ein Zeilenumbruch ausgegeben werden.
 
-Ist die eingegebene Zahl kleiner als Null soll die Fehlermeldung `Only positive numbers!` ausgegeben werden.
+Falls die eingegebene Zahl kleiner als Null ist, soll die Fehlermeldung `Only positive numbers!` ausgegeben werden.
 
 ### Beispieloutput
 
@@ -60,9 +60,9 @@ Only positive numbers!
 
 ## Program 03
 
-Das Programm fragt den Benutzer nach einer Ganzzahl. Im Anschluss gibt es alle Ganzzahlen von 0 bis inklusive der eingegebenen Zahl in aufsteigender Reihenfolge aus. Die Zahlen werden durch ein `, ` getrennt. Nach der letzten Zahl sonn keine trennung mehr stattfinden, sondern stattdessen ein Zeilenumbruch ausgegeben werden.
+Das Programm fragt den Benutzer nach einer Ganzzahl. Im Anschluss gibt es alle Ganzzahlen von 0 bis einschließlich der eingegebenen Zahl in aufsteigender Reihenfolge aus. Die Zahlen werden durch ein Komma und ein Leerzeichen (", ") getrennt. Nach der letzten Zahl soll keine Trennung mehr stattfinden, sondern stattdessen ein Zeilenumbruch ausgegeben werden.
 
-Ist die eingegebene Zahl kleiner als Null soll abwärts gezählt werden.
+Falls die eingegebene Zahl kleiner als Null ist, soll abwärts gezählt werden.
 
 ### Beispieloutput
 
@@ -80,7 +80,7 @@ Please enter a final number:  -2
 
 ## Program 04
 
-Das Programm fragt den Benutzer nach einer Ganzzahl. Im Anschluss gibt es die Summe alle Ganzzahlen von 0 bis zu der eingegebenen Zahl aus.
+Das Programm fragt den Benutzer nach einer Ganzzahl. Im Anschluss gibt es die Summe aller Ganzzahlen von 0 bis zur eingegebenen Zahl aus.
 
 ### Beispieloutput
 
@@ -119,7 +119,7 @@ Please enter a number:  4
 
 ### Hinweise
 
-Eine Ganzahl ist dann eine Primzahl, wenn sie nur durch sich selbst oder durch 1 ohne Rest teilbar ist. Das heißt, finden Sie eine Zahl, die größer 1 und kleiner als die eingegebene Nummer ist, welche die gegebene Zahl mit Rest 0 teilen kann, ist sie keine Primzahl.
+Eine Zahl ist dann eine Primzahl, wenn sie nur durch sich selbst oder durch 1 ohne Rest teilbar ist. Das heißt: Wenn Sie eine Zahl finden, die größer als 1 und kleiner als die eingegebene Zahl ist und die gegebene Zahl ohne Rest teilen kann, dann ist sie keine Primzahl.
 
 ## Program 06
 
