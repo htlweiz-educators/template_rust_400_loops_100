@@ -18,7 +18,7 @@ Das Programm fragt den Benutzer nach einer Ganzzahl. Im Anschluss gibt es alle G
 ### Beispieloutput
 
 ```
-Please enter a final number:  3
+Please enter a final number: 3
 
 0
 1
@@ -33,7 +33,7 @@ Das Programm fragt den Benutzer nach einer Ganzzahl. Im Anschluss gibt es alle G
 ### Beispieloutput
 
 ```
-Please enter a final number:  3
+Please enter a final number: 3
 
  0 1 2 3
 ```
@@ -47,13 +47,13 @@ Falls die eingegebene Zahl kleiner als Null ist, soll die Fehlermeldung `Only po
 ### Beispieloutput
 
 ```
-Please enter a final number:  3
+Please enter a final number: 3
 
 0, 1, 2, 3
 ```
 
 ```
-Please enter a final number:  -1
+Please enter a final number: -1
 
 Only positive numbers!
 ```
@@ -67,13 +67,13 @@ Falls die eingegebene Zahl kleiner als Null ist, soll abwärts gezählt werden.
 ### Beispieloutput
 
 ```
-Please enter a final number:  3
+Please enter a final number: 3
 
 0, 1, 2, 3
 ```
 
 ```
-Please enter a final number:  -2
+Please enter a final number: -2
 
 0, -1, -2
 ```
@@ -85,13 +85,13 @@ Das Programm fragt den Benutzer nach einer Ganzzahl. Im Anschluss gibt es die Su
 ### Beispieloutput
 
 ```
-Please enter a final number:  3
+Please enter a final number: 3
 
 The sum of all numbers from 0 to 3 is 6.
 ```
 
 ```
-Please enter a final number:  -2
+Please enter a final number: -2
 
 The sum of all numbers from 0 to -2 is -3.
 ```
@@ -103,7 +103,7 @@ Das Programm fragt den Benutzer nach einer Ganzzahl. Im Anschluss gibt es aus, o
 ### Beispieloutput
 
 ```
-Please enter a number:  3
+Please enter a number: 3
 
 3 is prime.
 ```
@@ -111,7 +111,7 @@ Please enter a number:  3
 oder
 
 ```
-Please enter a number:  4
+Please enter a number: 4
 
 4 is not prime.
 ```
@@ -128,7 +128,7 @@ Das Programm fragt den Benutzer nach einer Ganzzahl. Im Anschluss gibt es die Qu
 ### Beispieloutput
 
 ```
-Please enter a number:  312
+Please enter a number: 312
 
 The digit sum is 6.
 ```
