@@ -123,7 +123,7 @@ Eine Zahl ist dann eine Primzahl, wenn sie nur durch sich selbst oder durch 1 oh
 
 ## Program 06
 
-Das Programm fragt den Benutzer nach einer Ganzzahl. Im Anschluss gibt es aus die Quersumme der Zahl aus.
+Das Programm fragt den Benutzer nach einer Ganzzahl. Im Anschluss gibt es die Quersumme der Zahl aus.
 
 ### Beispieloutput
 
