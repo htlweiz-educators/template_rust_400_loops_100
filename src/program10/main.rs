@@ -19,7 +19,7 @@ fn main() {
                     break;
                 }
             }
-            Err(msg) => {
+            Err(_msg) => {
                 println!("A-NUMBER, Not an text!");
             }
         }
