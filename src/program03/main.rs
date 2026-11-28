@@ -1,1 +1,29 @@
-fn main() {}
+use std::io::{self, Write};
+
+fn main() {
+    let mut input = String::new();
+    print!("Please enter a final number: ");
+    io::stdout().flush().unwrap();
+    io::stdin().read_line(&mut input).expect("Failed to read line");
+    
+    let trimmed = input.trim();
+    if let Ok(num) = trimmed.parse::<i32>() {
+        println!();
+        let mut results = Vec::new();
+        if num >= 0 {
+            for i in 0..=num {
+                results.push(i.to_string());
+            }
+        } else {
+            let mut current = 0;
+            while current >= num {
+                results.push(current.to_string());
+                if current == num {
+                    break;
+                }
+                current -= 1;
+            }
+        }
+        println!("{}", results.join(", "));
+    }
+}
