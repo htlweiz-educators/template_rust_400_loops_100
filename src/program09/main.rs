@@ -11,7 +11,7 @@ fn main() {
 
         let trimmed = input.trim();
         if let Ok(num) = trimmed.parse::<i32>() {
-            if num < 100 || num > 200 {
+            if !(100..=200).contains(&num) {
                 println!("Told you inbetween 100 and 200, you fool!");
             } else {
                 println!("Great, thanks! Your input was {}.", num);
