@@ -7,17 +7,16 @@ fn main() {
     io::stdin()
         .read_line(&mut input)
         .expect("Failed to read line");
-    let trimmed = input.trim();
-    println!();
-    if let Ok(num) = trimmed.parse::<i32>() {
-        if num < 0 {
-            println!("Only positive numbers!");
-        } else {
-            let mut results = Vec::new();
-            for i in 0..=num {
-                results.push(i.to_string());
+    let input: i32 = input.trim_end().parse().expect("Failed to parse");
+    if input < 0 {
+        println!("Only positive number!")
+    } else {
+        for count in 00..=input {
+            if count == input {
+                println!("{count}")
+            } else {
+                print!("{count}, ");
             }
-            println!("{}", results.join(", "));
         }
     }
 }

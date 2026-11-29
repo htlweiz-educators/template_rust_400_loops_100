@@ -1,5 +1,3 @@
-
-
 fn main() {
     for i in 1..=127 {
         print!("{:03} ", i);

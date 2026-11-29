@@ -214,7 +214,7 @@ If the user enters something other than a number, they are also notified of thei
 Please enter a number bigger or equal to 100 and smaller or equal to 200: 99
 Told you inbetween 100 and 200, you fool!
 Please enter a number bigger or equal to 100 and smaller or equal to 200: Onehundret
-A-NUMBER, Not an text!
+A-NUMBER, Not a text!
 Please enter a number bigger or equal to 100 and smaller or equal to 200: 100
 Great, thanks! Your input was 100.
 ```

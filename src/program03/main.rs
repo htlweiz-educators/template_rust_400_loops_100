@@ -4,26 +4,20 @@ fn main() {
     let mut input = String::new();
     print!("Please enter a final number: ");
     io::stdout().flush().unwrap();
-    io::stdin().read_line(&mut input).expect("Failed to read line");
-    
-    let trimmed = input.trim();
-    if let Ok(num) = trimmed.parse::<i32>() {
-        println!();
-        let mut results = Vec::new();
-        if num >= 0 {
-            for i in 0..=num {
-                results.push(i.to_string());
-            }
+    io::stdin()
+        .read_line(&mut input)
+        .expect("Failed to read line");
+    let input: i32 = input.trim_end().parse().expect("Failed to parse");
+    let mult = match input < 0 {
+        true => -1,
+        _ => 1,
+    };
+    println!();
+    for count in 0..=(input * mult) {
+        if count == (input * mult) {
+            println!("{}", count * mult)
         } else {
-            let mut current = 0;
-            while current >= num {
-                results.push(current.to_string());
-                if current == num {
-                    break;
-                }
-                current -= 1;
-            }
+            print!("{}, ", count * mult);
         }
-        println!("{}", results.join(", "));
     }
 }
