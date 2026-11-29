@@ -1,0 +1,3 @@
+Please enter a final number: 
+0
+1

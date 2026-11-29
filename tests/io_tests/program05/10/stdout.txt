@@ -1,0 +1,2 @@
+Please enter a number: 
+10 is not prime.

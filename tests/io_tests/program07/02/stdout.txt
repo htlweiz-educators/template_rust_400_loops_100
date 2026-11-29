@@ -1,0 +1,6 @@
+Please enter the first number:  Please enter the second number: ---------
+Mean: 4.5
+----------------------------------------
+Please enter the first number:  Please enter the second number: ---------
+Mean: 0.0
+----------------------------------------
