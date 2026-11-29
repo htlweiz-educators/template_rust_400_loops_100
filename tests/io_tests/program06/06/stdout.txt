@@ -1,0 +1,2 @@
+Please enter a number: 
+The digit sum is 6.

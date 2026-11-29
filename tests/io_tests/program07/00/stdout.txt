@@ -1,0 +1,24 @@
+Please enter the first number:  Please enter the second number: ---------
+Mean: 3.0
+----------------------------------------
+Please enter the first number:  Please enter the second number: ---------
+Mean: 0.0
+----------------------------------------
+Please enter the first number:  Please enter the second number: ---------
+Mean: -0.1
+----------------------------------------
+Please enter the first number:  Please enter the second number: ---------
+Mean: 0.1
+----------------------------------------
+Please enter the first number:  Please enter the second number: ---------
+Mean: 3.0
+----------------------------------------
+Please enter the first number:  Please enter the second number: ---------
+Mean: 0.5
+----------------------------------------
+Please enter the first number:  Please enter the second number: ---------
+Mean: 0.5
+----------------------------------------
+Please enter the first number:  Please enter the second number: ---------
+Mean: 0.0
+----------------------------------------

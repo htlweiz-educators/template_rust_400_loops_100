@@ -1,0 +1,2 @@
+Please enter a number bigger or equal to 100 and smaller or equal to 200: A-NUMBER, Not a text!
+Please enter a number bigger or equal to 100 and smaller or equal to 200: Great, thanks! Your input was 100.
